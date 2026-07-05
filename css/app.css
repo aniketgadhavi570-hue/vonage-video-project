@@ -31,3 +31,10 @@ body, html {
     border: 3px solid white;
     border-radius: 3px;
 }
+h1 {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: #2c3e50;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
