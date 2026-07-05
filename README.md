@@ -1,5 +1,5 @@
 This project is a basic multi-user video application built using Vonage Vidoe API 
-its is devloped as a part of Vonage Techincal support Engineer take home assignment.
+its is devloped as a part of Vonage Technical support Engineer take home assignment.
 
 FEATURES 
 - Multi-user video conferencing
